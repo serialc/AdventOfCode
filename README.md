@@ -8,8 +8,13 @@ My [Advent of Code](https://adventofcode.com/) solutions
 [2023](/2023)
 [2024](/2024)
 [2025](/2025)
+[2026](/2026)
 
 ## Highlights
+
+### 2026
+
+Nothing yet!
 
 ### 2015 (in August 2026)
 
