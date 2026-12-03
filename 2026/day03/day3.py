@@ -23,7 +23,7 @@ def loadInput(input_file):
     surf = np.array(data)
     surf[surf == "#"] = 1
     surf[surf == "."] = 0
-    surf = np.array(surf, dtype=np.int8)
+    surf = np.array(surf, dtype=np.uint8)
 
     cmc.matPrint(surf)
     return surf
@@ -56,6 +56,8 @@ def solve(data, grid=True):
     """Find number of grid aligned squares."""
     h, w = data.shape
 
+    squares = []
+
     count = 0
     # look south and east for corners
     for ty in range(h - 1):
@@ -78,6 +80,7 @@ def solve(data, grid=True):
                                 and data[by, bx] == 1
                             ):
                                 count += 1
+                                squares.append([ty, tx, by, bx, 0])
 
     # can be rotated, count those as well
     if not grid:
@@ -86,21 +89,23 @@ def solve(data, grid=True):
 
                 # look for other corners if this one is a '1'
                 if data[ty, tx] == 1:
-
+                    # maximum size is the minimum of either width/height
                     # minimum size for rotated is 2
                     #  .#.
                     #  #.#
                     #  .#.
-                    # maximum is the minimum width/height - 1 (for rotated - not rectilinear)
 
-                    # look for all possible rotated squares
+                    # look for all possible square sizes
                     for size in range(2, min(h, w)):
 
                         # print("Size", size, "from # at", ty, tx)
 
+                        # try for each rotation
                         for dy in range(1, size):
+                            # this little gem helps solve this
                             dx = size - dy
 
+                            # if any of the other targeted corners are out of bounds then continue
                             if (
                                 ty + dy >= h
                                 or tx + dx >= w
@@ -116,6 +121,7 @@ def solve(data, grid=True):
                                 and data[ty + dx, tx - dy] == 1
                             ):
                                 count += 1
+                                squares.append([ty, tx, dy, dx, 1])
 
     return count
 
