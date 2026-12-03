@@ -1,13 +1,12 @@
-"""AoC 2026 - Day 2."""
+"""AoC 2026 - Day 3."""
 
 # import math
 # import re
 # import copy
 # import json
+# import functools  # for memoization
 import numpy as np
 import cmcaoc as cmc
-
-# import functools  # for memoization
 
 
 def loadInput(input_file):

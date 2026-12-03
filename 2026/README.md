@@ -11,8 +11,9 @@ Nothing yet
 
 Day:
 
-1. List parsing
-2. List looping, indexing, count
+1. list parsing
+2. list looping, indexing, count
+3. surface, rotation, matrix
 
 ### Errors that cost time
 
