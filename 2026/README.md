@@ -1,7 +1,8 @@
 # 2026
 ## Highlights
 
-Nothing yet
+![Tree Quads - normal](day03/day3p1.png)
+![Tree Quads - rotated](day03/day3p2.png)
 
 ### Comments
 
