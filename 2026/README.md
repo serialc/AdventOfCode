@@ -14,6 +14,7 @@ Day:
 1. list parsing
 2. list looping, indexing, count
 3. surface, rotation, matrix
+4. memoization, recursion, folding
 
 ### Errors that cost time
 
