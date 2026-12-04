@@ -7,6 +7,7 @@
 # import functools  # for memoization
 import numpy as np
 import cmcaoc as cmc
+from PIL import Image, ImageDraw
 
 
 def loadInput(input_file):
@@ -122,6 +123,35 @@ def solve(data, grid=True):
                             ):
                                 count += 1
                                 squares.append([ty, tx, dy, dx, 1])
+
+    # draw the squares
+    mult = 2
+    img1 = Image.new("RGB", (h * mult, w * mult))
+    img2 = Image.new("RGB", (h * mult, w * mult))
+    draw1 = ImageDraw.Draw(img1, "RGBA")
+    draw2 = ImageDraw.Draw(img2, "RGBA")
+    for s in squares:
+        opacity = 4
+        p1c = (55, 55, 255, opacity * 10)
+        p2c = (255, 55, 55, opacity * 10)
+        if s[4] == 0:
+            y1, x1, y2, x2, _ = s
+            y1, x1, y2, x2 = [mult * v for v in [y1, x1, y2, x2]]
+            points = ((y1, x1), (y1, x2), (y2, x2), (y2, x1))
+            draw1.polygon(xy=points, outline=p1c, fill=None)
+        if s[4] == 1:
+            y, x, dy, dx, _ = s
+            y, x, dy, dx = [mult * v for v in [y, x, dy, dx]]
+            points = (
+                (y, x),
+                (y + dy, x + dx),
+                (y + dy + dx, x + dx - dy),
+                (y + dx, x - dy),
+            )
+            draw2.polygon(xy=points, outline=p2c, fill=None)
+    # img.show()
+    img1.save("day3p1.png", "PNG")
+    img2.save("day3p2.png", "PNG")
 
     return count
 

@@ -14,7 +14,8 @@ My [Advent of Code](https://adventofcode.com/) solutions
 
 ### 2026
 
-Nothing yet!
+![Tree Quads - normal](2026/day03/day3p1.png)
+![Tree Quads - rotated](2026/day03/day3p2.png)
 
 ### 2015 (in August 2026)
 
