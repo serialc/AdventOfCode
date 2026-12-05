@@ -143,6 +143,7 @@ def solve(data, bp=3):
 
 
 def solve2(ops):
+    """Get the sum of the possible values with the keypad."""
     found = [0]
     todo = [0]
 
