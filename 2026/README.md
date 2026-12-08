@@ -7,6 +7,8 @@
 ### Comments
 
 6. Grinded through it, probably should have rethough my strategy but I was making (slow) progress.
+7. Can't find the big 'X'
+8. I suspect only 316,227 characters of the 10 trillion string needs to be generated
 
 ### Tags
 
@@ -18,6 +20,8 @@ Day:
 4. memoization, recursion, folding
 5. memoization, (not) recursion 
 6. surface, numpy, neighbours
+7. node relations, bidirectional
+8. encryption, very large strings
 
 ### Errors that cost time
 
