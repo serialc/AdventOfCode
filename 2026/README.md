@@ -9,6 +9,7 @@
 6. Grinded through it, probably should have rethough my strategy but I was making (slow) progress.
 7. Can't find the big 'X'
 8. I suspect only 316,227 characters of the 10 trillion string needs to be generated
+9. See day 6 above.
 
 ### Tags
 
@@ -22,9 +23,11 @@ Day:
 6. surface, numpy, neighbours
 7. node relations, bidirectional
 8. encryption, very large strings
+9. surface, logic-puzzle
 
 ### Errors that cost time
 
 - Make sure your assertion tests are correct.
 - Recursion isn't always the answer.
 - np.fliplr(m) and np.flipup(m) return the modified matrix, not modify it in place.
+- doing an assignment with [x,y] rather than [y,x] can ruin your day
