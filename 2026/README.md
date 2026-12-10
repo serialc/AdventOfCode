@@ -24,6 +24,7 @@ Day:
 7. node relations, bidirectional
 8. encryption, very large strings
 9. surface, logic-puzzle
+10. routing, shortest path
 
 ### Errors that cost time
 
