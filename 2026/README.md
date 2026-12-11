@@ -7,9 +7,10 @@
 ### Comments
 
 6. Grinded through it, probably should have rethough my strategy but I was making (slow) progress.
-7. Can't find the big 'X'
-8. I suspect only 316,227 characters of the 10 trillion string needs to be generated
+7. Can't find the big 'X'.
+8. I suspect only 316,227 characters of the 10 trillion string need to be generated.
 9. See day 6 above.
+10. P2 won't complete in this universe.
 
 ### Tags
 
@@ -25,6 +26,7 @@ Day:
 8. encryption, very large strings
 9. surface, logic-puzzle
 10. routing, shortest path
+11. graph, exponential growth, instructions
 
 ### Errors that cost time
 
